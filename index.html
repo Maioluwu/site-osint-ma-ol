@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Le Ptérodactyle de Ciudad Juárez — Enquête OSINT</title>
+<meta content="Comment une vidéo de caméra de surveillance de 1,5 seconde, modifiée par IA et relayée par Jaime Maussan, a transformé Internet en Jurassic Park." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body class="gates-locked" data-page="index">
+<div aria-hidden="true" class="jp-gates" id="jpGates">
+<div class="jp-gate-door jp-gate-left">
+<div class="jp-gate-bar"></div>
+<div class="jp-gate-bar"></div>
+</div>
+<div class="jp-gate-door jp-gate-right">
+<div class="jp-gate-bar"></div>
+<div class="jp-gate-bar"></div>
+</div>
+<div class="jp-gate-sign">
+<span class="jp-sign-sub" data-i18n="k1">SECTEUR CIUDAD JUÁREZ · ACCÈS AUTORISÉ</span>
+<span class="jp-sign-title" data-i18n="k2">DOSSIER #67</span>
+</div>
+</div>
+<div aria-hidden="true" class="progress-bar" id="progressBar"></div>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-dot"></span>
+<span data-i18n="k3">DOSSIER <strong>#67</strong></span>
+</a>
+<button aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir le menu" class="nav-toggle" data-i18n-attr="aria-label:a117" id="navToggle">
+<span></span><span></span><span></span>
+</button>
+<nav aria-label="Navigation principale" class="main-nav" data-i18n-attr="aria-label:a118" id="mainNav">
+<a class="nav-link active" data-i18n="k4" href="index.html">L'Enquête</a>
+<a class="nav-link" data-i18n="k5" href="coulisses.html">Les Coulisses</a>
+<a class="nav-link" data-i18n="k6" href="mythes.html">La Fabrique des mythes</a>
+</nav>
+<div class="header-tools">
+<div aria-label="Langue" class="lang-switch" data-i18n-attr="aria-label:ui.lang" role="group">
+<button aria-pressed="true" class="lang-btn" data-lang="fr" type="button">FR</button>
+<button aria-pressed="false" class="lang-btn" data-lang="en" type="button">EN</button>
+</div>
+<button aria-label="Passer au thème clair" class="theme-toggle" id="themeToggle" type="button">
+<svg aria-hidden="true" class="icon-sun" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+<svg aria-hidden="true" class="icon-moon" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+</button>
+</div>
+</div>
+</header>
+<section class="hero" id="introduction">
+<div class="container hero-grid">
+<div class="hero-content reveal">
+<div class="eyebrow">
+<span class="badge badge-cyan" data-i18n="k7">ENQUÊTE NUMÉRIQUE &amp; OSINT</span>
+<span class="mono-meta" data-i18n="k8">NOVEMBRE 2026 · CIUDAD JUÁREZ</span>
+</div>
+<h1 data-i18n="k9">Le Ptérodactyle du Mexique</h1>
+<p class="lead" data-i18n="k10">
+          Comment on en est arrivé là ? Comment Internet s'est-il transformé en <em>Jurassic Park</em> à ciel ouvert ?
+        </p>
+<p class="hero-sub" data-i18n="k11">
+          Remontons aux prémices de cette trend et découvrons comment une simple séquence a retourné les réseaux sociaux le temps de quelques jours.
+        </p>
+<div class="hero-actions">
+<a class="btn btn-primary" data-i18n="k12" href="#chapitre-1">Ouvrir le dossier ↓</a>
+<a class="btn btn-ghost" data-i18n="k13" href="coulisses.html">Voir les coulisses OSINT</a>
+</div>
+</div>
+<figure class="media-card hero-media reveal">
+<div class="media-header">
+<span class="mono-meta" data-i18n="k14">MEME VIRAL</span>
+<span class="badge badge-red" data-i18n="k15">VIRALITÉ</span>
+</div>
+<div class="video-wrapper">
+<video controls="" data-fallback="assets/video-meme-jurassic.mp4" playsinline="" preload="metadata">
+<source src="assets/video-meme-jurassic.mp4" type="video/mp4"/>
+</video>
+</div>
+<figcaption data-i18n="k16">Extrait de la vague de memes « Jurassic Park » ayant envahi les fils d'actualité.</figcaption>
+</figure>
+</div>
+</section>
+<div class="container layout-with-toc">
+<aside aria-label="Sommaire des chapitres" class="toc" data-i18n-attr="aria-label:a119">
+<p class="toc-title" data-i18n="k17">INDEX DU DOSSIER</p>
+<ol>
+<li><a class="toc-link" data-i18n="k18" href="#chapitre-1">01. La vidéo « originale »</a></li>
+<li><a class="toc-link" data-i18n="k19" href="#chapitre-2">02. L'auteur et le piège de l'IA</a></li>
+<li><a class="toc-link" data-i18n="k20" href="#chapitre-3">03. Qui est Jaime Maussan ?</a></li>
+<li><a class="toc-link" data-i18n="k21" href="#chapitre-4">04. Cas similaires &amp; mythes</a></li>
+</ol>
+</aside>
+<main class="article-content">
+<section class="chapter reveal" id="chapitre-1">
+<div class="chapter-meta">
+<span class="chapter-num" data-i18n="k22">CHAPITRE 01</span>
+<span class="mono-meta" data-i18n="k23">GÉOLOCALISATION &amp; DÉBUNKAGE</span>
+</div>
+<h2 data-i18n="k24">La vidéo du ptérodactyle « originale »</h2>
+<p data-i18n="k25">
+          Voici la vidéo qui a bouleversé Internet dès novembre 2026. On y voit ce qui s'apparente à un ptérodactyle volant dans le ciel de <strong>Ciudad Juárez</strong>, près de l'aéroport Abraham González, au Mexique, non loin de la frontière américaine.
+        </p>
+<div class="media-grid-2">
+<figure class="media-card">
+<div class="media-header">
+<span class="mono-meta" data-i18n="k26">ARCHIVE 29.10</span>
+<span class="badge badge-cyan" data-i18n="k27">SOURCE</span>
+</div>
+<div class="video-wrapper">
+<video controls="" data-fallback="assets/video-originale-29-10.mp4" playsinline="" preload="metadata">
+<source src="assets/video-originale-29-10.mp4" type="video/mp4"/>
+</video>
+</div>
+<figcaption data-i18n="k28">La séquence attribuée au 29 octobre 2026, point de départ de la rumeur.</figcaption>
+</figure>
+<figure class="media-card">
+<div class="media-header">
+<span class="mono-meta" data-i18n="k29">CARTOGRAPHIE</span>
+<span class="badge badge-cyan" data-i18n="k30">GEO-INT</span>
+</div>
+<button aria-label="Agrandir la carte de Ciudad Juárez" class="lightbox-trigger" data-caption="Localisation de Ciudad Juárez, à la frontière entre le Mexique et les États-Unis." data-i18n-attr="aria-label:a120;data-caption:a121" data-lightbox="assets/carte-ciudad-juarez.png">
+<img alt="Carte localisant Ciudad Juárez au nord du Mexique" data-fallback="assets/carte-ciudad-juarez.png" data-i18n-attr="alt:a122" src="assets/carte-ciudad-juarez.png"/>
+<span class="zoom-hint" data-i18n="k31">Agrandir ⤢</span>
+</button>
+<figcaption data-i18n="k32">Ciudad Juárez, au nord du Mexique, tout près de la frontière américaine.</figcaption>
+</figure>
+</div>
+<p data-i18n="k33">
+          La publication de la vidéo originale a suscité beaucoup d'attention et de curiosité. Certains internautes ont commencé à vouloir croire à la réapparition de ce dinosaure ; d'autres en ont profité pour créer une multitude de contenus générés par intelligence artificielle, ce qui a saturé les réseaux sociaux et fini par créer une véritable trend : le mème du ptérodactyle.
+        </p>
+<p data-i18n="k34">
+          Suite à nos recherches, nous avons repéré une multitude de vidéos de cette créature disparue volant dans le ciel mexicain, avec plusieurs points de vue et plusieurs pistes audio différentes.
+        </p>
+<figure class="media-card">
+<div class="media-header">
+<span class="mono-meta" data-i18n="k35">COMPILATION RÉSEAUX SOCIAUX</span>
+<span class="badge badge-red" data-i18n="k36">CONTENUS IA</span>
+</div>
+<div class="video-wrapper">
+<video controls="" data-fallback="assets/compilation-pterodactyl.mp4" playsinline="" preload="metadata">
+<source src="assets/compilation-pterodactyl.mp4" type="video/mp4"/>
+</video>
+</div>
+<figcaption data-i18n="k37">Compilation de vidéos virales montrant de supposés ptérodactyles dans le ciel mexicain.</figcaption>
+</figure>
+<div class="evidence-box">
+<div class="evidence-box-header">
+<span class="badge badge-red" data-i18n="k38">INCOHÉRENCES RELEVÉES</span>
+<h3 data-i18n="k39">Comment nous avons prouvé l'usage de l'IA</h3>
+</div>
+<p data-i18n="k40">
+            Nous avons vérifié que les contenus diffusés étaient générés par IA en traquant les anomalies visuelles dans les compilations de vidéos :
+          </p>
+<div class="clues-grid">
+<div class="clue-card">
+<span class="clue-tag" data-i18n="k41">ANOMALIE #1 · MÉTÉO &amp; LUMIÈRE</span>
+<h4 data-i18n="k42">Du jour à la nuit sans transition</h4>
+<p data-i18n="k43">La météo et la luminosité changent brutalement entre des extraits censés filmer le même événement : une séquence se déroule de nuit, la suivante en plein jour.</p>
+</div>
+<div class="clue-card">
+<span class="clue-tag" data-i18n="k44">ANOMALIE #2 · GÉOGRAPHIE</span>
+<h4 data-i18n="k45">Un magasin Target au Mexique</h4>
+<p data-i18n="k46">Dans l'une des vidéos, on distingue un magasin rouge de l'enseigne américaine <strong>Target</strong>. Après vérification, la marque ne possède aucun magasin au Mexique — un indice majeur pointant vers un montage viral destiné au buzz.</p>
+</div>
+</div>
+</div>
+<figure class="media-card">
+<div class="media-header">
+<span class="mono-meta" data-i18n="k47">ANALYSE VIDÉO</span>
+<span class="badge badge-cyan" data-i18n="k48">YOUTUBE</span>
+</div>
+<div class="iframe-wrapper">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" data-i18n-attr="title:a123" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/TR-FMK-qmTQ" title="Analyse du phénomène par Les Dossiers de Djo">
+</iframe>
+</div>
+<figcaption data-i18n="k49">
+            Analyse complémentaire du phénomène sur la chaîne <em>Les Dossiers de Djo</em> —
+            <a href="https://youtu.be/TR-FMK-qmTQ" rel="noopener noreferrer" target="_blank">Ouvrir directement sur YouTube ↗</a>
+</figcaption>
+</figure>
+</section>
+<section class="chapter reveal" id="chapitre-2">
+<div class="chapter-meta">
+<span class="chapter-num" data-i18n="k50">CHAPITRE 02</span>
+<span class="mono-meta" data-i18n="k51">ORIGINE &amp; AMPLIFICATION</span>
+</div>
+<h2 data-i18n="k52">L'auteur de la vidéo et le piège de l'amélioration par IA</h2>
+<p data-i18n="k53">
+          Après des recherches approfondies, une date clé ressort : le <strong>29 octobre 2026</strong>. Selon notre enquête, la caméra de surveillance d'un habitant aurait capturé une très courte séquence de <strong>1,5 seconde</strong> montrant un animal en train de voler dans le ciel de Ciudad Juárez.
+        </p>
+<p data-i18n="k54">
+          À la suite de cette publication, le journaliste et propriétaire de <em>Maussan Televisión</em>, <strong>Jaime Maussan</strong> — connu au Mexique pour ses vidéos complotistes et catégorisé comme ufologue —, décide de promouvoir cette séquence dans l'une de ses émissions diffusées sur YouTube.
+        </p>
+<figure class="media-card">
+<div class="media-header">
+<span class="mono-meta" data-i18n="k55">DIFFUSION MAUSSAN TELEVISIÓN</span>
+<span class="badge badge-red" data-i18n="k56">AMPLIFICATEUR</span>
+</div>
+<div class="iframe-wrapper">
+<iframe allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" src="https://www.youtube.com/embed/Qi8vGJNDnI8" title="Séquence de Jaime Maussan sur le supposé ptérodactyle">
+</iframe>
+</div>
+<figcaption data-i18n="k57">Séquence dans laquelle Jaime Maussan met en avant la vidéo du supposé ptérodactyle.</figcaption>
+</figure>
+<p data-i18n="k58">
+          Notre enquête démontre que le phénomène prend une ampleur considérable au Mexique à partir de cette date, avant de s'étendre à l'international via les réseaux sociaux. Si l'auteur initial de l'enregistrement reste difficile à identifier formellement, tout indique que Jaime Maussan en est le premier grand diffuseur.
+        </p>
+<p data-i18n="k59">
+          Dans sa propre vidéo, il affirme avoir utilisé une <strong>intelligence artificielle pour « améliorer » la qualité</strong> des images de vidéosurveillance afin de mieux distinguer l'animal. C'est précisément là que naît le mirage.
+        </p>
+<div class="ai-process-card">
+<p class="mono-meta" data-i18n="k60">MÉCANISME TECHNIQUE · HALLUCINATION PAR UPSCALING</p>
+<h3 data-i18n="k61">Comment un héron devient un dinosaure</h3>
+<div class="ai-steps">
+<div class="ai-step">
+<span class="step-badge" data-i18n="k62">1. IMAGE BRUTE</span>
+<h4 data-i18n="k63">Un grand oiseau filmé de loin</h4>
+<p data-i18n="k64">La caméra de surveillance capte un sujet flou durant 1,5 seconde : probablement un <strong>héron</strong>, un grand oiseau pouvant atteindre <strong>2 mètres d'envergure</strong> dont la silhouette en vol rappelle celle d'un ptérodactyle.</p>
+</div>
+<div aria-hidden="true" class="ai-arrow">→</div>
+<div class="ai-step">
+<span class="step-badge" data-i18n="k65">2. TRAITEMENT IA</span>
+<h4 data-i18n="k66">L'algorithme invente les pixels manquants</h4>
+<p data-i18n="k67">Lorsqu'une IA d'amélioration vidéo ne dispose pas d'assez d'informations visuelles, elle comble les vides en ajoutant et en inventant de nouveaux détails morphologiques.</p>
+</div>
+<div aria-hidden="true" class="ai-arrow">→</div>
+<div class="ai-step ai-step-alert">
+<span class="step-badge badge-red" data-i18n="k68">3. RÉSULTAT VIRAL</span>
+<h4 data-i18n="k69">Un « ptérodactyle » ressuscité</h4>
+<p data-i18n="k70">L'IA greffe des attributs préhistoriques à l'oiseau. Jaime Maussan s'empare de cette vidéo « boostée » comme preuve de ses thèses, et les internautes prennent le relais avec d'autres faux générés par IA.</p>
+</div>
+</div>
+</div>
+<blockquote class="transition-quote" data-i18n="k71">
+          Mais une question demeure après toutes ces recherches : qui est réellement Jaime Maussan, comment suscite-t-il autant d'intérêt avec ses vidéos « lanceuses d'alerte », et existe-t-il d'autres cas similaires sur ses réseaux ?
+        </blockquote>
+</section>
+<section class="chapter reveal" id="chapitre-3">
+<div class="chapter-meta">
+<span class="chapter-num" data-i18n="k72">CHAPITRE 03</span>
+<span class="mono-meta" data-i18n="k73">PROFIL &amp; MODÈLE ÉCONOMIQUE</span>
+</div>
+<h2 data-i18n="k74">Qui est Jaime Maussan ?</h2>
+<div class="profile-card">
+<div class="profile-photo">
+<button aria-label="Agrandir le portrait de Jaime Maussan" class="lightbox-trigger" data-caption="Jaime Maussan, journaliste mexicain et figure de l'ufologie." data-i18n-attr="aria-label:a124;data-caption:a125" data-lightbox="assets/jaime-maussan.jpg">
+<img alt="Portrait de Jaime Maussan en costume" data-fallback="assets/jaime-maussan.jpg" data-i18n-attr="alt:a126" src="assets/jaime-maussan.jpg"/>
+<span class="zoom-hint">⤢</span>
+</button>
+</div>
+<div class="profile-details">
+<span class="badge badge-cyan" data-i18n="k75">FICHE SUJET</span>
+<h3 data-i18n="k76">Jaime Maussan</h3>
+<p data-i18n="k77">
+              Journaliste mexicain de métier, il se proclame expert dans de multiples domaines et profite de sa notoriété pour bâtir un véritable business médiatique autour du surnaturel.
+            </p>
+<ul class="profile-stats">
+<li data-i18n="k78"><strong>Média principal :</strong> Maussan Televisión (direct 24/7)</li>
+<li data-i18n="k79"><strong>Audience TikTok :</strong> 1,2 million d'abonnés</li>
+<li data-i18n="k80"><strong>Plateformes :</strong> YouTube, Facebook, Instagram, TikTok</li>
+</ul>
+</div>
+</div>
+<p data-i18n="k81">
+          Si son profil pourrait faire l'objet de longues heures d'analyse, c'est surtout sa carrière d'ufologue qui éclaire l'affaire du ptérodactyle. Fait marquant : malgré des mensonges, des dissimulations et des trucages avérés, les infox qu'il produit n'entament pas sa notoriété. Il reste massivement suivi et reconnu.
+        </p>
+<div class="timeline-cards">
+<article class="timeline-card">
+<span class="timeline-date" data-i18n="k82">2015 · ÉVÉNEMENT « SOIS TÉMOIN »</span>
+<h4 data-i18n="k83">La fausse momie extraterrestre</h4>
+<p data-i18n="k84">
+              Son obsession pour les traces extraterrestres éclate au grand jour lorsqu'il anime l'événement « Sois témoin », affirmant avoir découvert un corps momifié d'origine alien. C'est sa première infox majeure : le cadavre est par la suite identifié comme celui d'un <strong>enfant humain</strong>. Loin de freiner sa carrière, l'épisode l'installe comme icône des récits surnaturels.
+            </p>
+</article>
+<article class="timeline-card timeline-card-alert">
+<span class="timeline-date" data-i18n="k85">FIN 2020 · DÉRIVE MÉDICALE</span>
+<h4 data-i18n="k86">L'affaire « Hydrotene » contre le COVID</h4>
+<p data-i18n="k87">
+              Derrière un personnage parfois caricatural se cache un enjeu réel : son influence sur un public crédule. Fin 2020, il s'improvise expert médical et promeut la solution <strong>« Hydrotene »</strong>, prétendument naturelle et efficace à <strong>96 %</strong> contre le COVID et les maladies virales, soutenue selon lui par des décennies de recherches menées avec les médecins José de Jesús, Zalce Benítez, Víctor Gómez Lerma et Jesús Morán. La santé devient ainsi un autre levier pour monétiser son audience.
+            </p>
+</article>
+</div>
+<h3 data-i18n="k88">L'écosystème commercial de Maussan Televisión</h3>
+<p data-i18n="k89">
+          Son activité centrale reste le média qu'il a développé autour de sa « passion » : <strong>Maussan Televisión</strong>. Décliné sur YouTube, Facebook, Instagram et TikTok (où son compte personnel réunit 1,2 million d'abonnés), le média publie des vidéos explicatives sur des phénomènes surnaturels apparus sur Internet — dont il est parfois lui-même l'instigateur. Les commentaires témoignent d'une communauté fidèle qui adhère largement à ses récits.
+        </p>
+<p data-i18n="k90">
+          L'entreprise fonctionne aussi comme une régie commerciale : sur le site officiel de <em>Maussan Televisión</em>, les marques sont invitées à le contacter pour diffuser leurs annonces sur la chaîne, qui émet en direct 24h/24 et 7j/7.
+        </p>
+<div class="media-grid-2">
+<figure class="media-card">
+<div class="media-header">
+<span class="mono-meta" data-i18n="k91">PIÈCE #05 · IDENTITÉ VISUELLE</span>
+<span class="badge badge-cyan" data-i18n="k92">MÉDIA</span>
+</div>
+<button aria-label="Agrandir le logo Maussan Televisión" class="lightbox-trigger" data-caption="Logo officiel de Maussan Televisión." data-i18n-attr="aria-label:a127;data-caption:a128" data-lightbox="assets/logo-maussan-tv.png">
+<img alt="Logo de Maussan Televisión" data-fallback="assets/logo-maussan-tv.png" data-i18n-attr="alt:a129" src="assets/logo-maussan-tv.png"/>
+<span class="zoom-hint" data-i18n="k31">Agrandir ⤢</span>
+</button>
+<figcaption data-i18n="k93">Identité officielle de la chaîne <em>Maussan Televisión</em>.</figcaption>
+</figure>
+<figure class="media-card">
+<div class="media-header">
+<span class="mono-meta" data-i18n="k94">PIÈCE #06 · MONÉTISATION</span>
+<span class="badge badge-cyan" data-i18n="k95">SITE OFFICIEL</span>
+</div>
+<button aria-label="Agrandir la capture de la page publicitaire" class="lightbox-trigger" data-caption="Page publicitaire du site Maussan Televisión invitant les marques à s'associer à son audience." data-i18n-attr="aria-label:a130;data-caption:a131" data-lightbox="assets/pub-maussan-tv.png">
+<img alt="Capture d'écran de la page Anúnciate en Maussan Televisión" data-fallback="assets/pub-maussan-tv.png" data-i18n-attr="alt:a132" src="assets/pub-maussan-tv.png"/>
+<span class="zoom-hint" data-i18n="k31">Agrandir ⤢</span>
+</button>
+<figcaption data-i18n="k96">Offre publicitaire du site officiel : « Connecte-toi avec une audience engagée, curieuse et fidèle ».</figcaption>
+</figure>
+</div>
+</section>
+<section class="chapter reveal" id="chapitre-4">
+<div class="chapter-meta">
+<span class="chapter-num" data-i18n="k97">CHAPITRE 04</span>
+<span class="mono-meta" data-i18n="k98">MISE EN PERSPECTIVE</span>
+</div>
+<h2 data-i18n="k99">Cas similaires et fabrique des mythes numériques</h2>
+<p data-i18n="k100">
+          Après analyse des différents réseaux de Jaime Maussan, le constat est sans appel : il n'en est pas à son coup d'essai en matière de <em>clickbait</em> et de fausses informations autour de phénomènes paranormaux ou surnaturels.
+        </p>
+<div class="media-grid-2">
+<figure class="media-card">
+<div class="media-header">
+<span class="mono-meta" data-i18n="k101">ARCHIVE #07 · RÉCIDIVE</span>
+<span class="badge badge-red" data-i18n="k102">CLICKBAIT</span>
+</div>
+<button aria-label="Agrandir la capture 1" class="lightbox-trigger" data-caption="Capture d'une vidéo paranormale publiée sur les réseaux de Jaime Maussan." data-i18n-attr="aria-label:a133;data-caption:a134" data-lightbox="assets/screen-maussan-1.jpg">
+<img alt="Capture d'écran de vidéo d'alien ou de monstre de Jaime Maussan" data-fallback="assets/screen-maussan-1.jpg" data-i18n-attr="alt:a135" src="assets/screen-maussan-1.jpg"/>
+<span class="zoom-hint" data-i18n="k31">Agrandir ⤢</span>
+</button>
+<figcaption data-i18n="k103">Exemple de contenu paranormal mis en avant sur ses réseaux.</figcaption>
+</figure>
+<figure class="media-card">
+<div class="media-header">
+<span class="mono-meta" data-i18n="k104">ARCHIVE #08 · RÉCIDIVE</span>
+<span class="badge badge-red" data-i18n="k102">CLICKBAIT</span>
+</div>
+<button aria-label="Agrandir la capture 2" class="lightbox-trigger" data-caption="Autre exemple de créature ou phénomène surnaturel relayé par Maussan." data-i18n-attr="aria-label:a136;data-caption:a137" data-lightbox="assets/screen-maussan-2.jpg">
+<img alt="Autre capture d'écran de vidéo paranormale de Jaime Maussan" data-fallback="assets/screen-maussan-2.jpg" data-i18n-attr="alt:a138" src="assets/screen-maussan-2.jpg"/>
+<span class="zoom-hint" data-i18n="k31">Agrandir ⤢</span>
+</button>
+<figcaption data-i18n="k105">Un format sensationnaliste récurrent qui alimente l'engagement.</figcaption>
+</figure>
+</div>
+<p data-i18n="k106">
+          Au-delà du cas Maussan, nous avons repéré de nombreuses autres vidéos ou prétendues preuves de l'existence de créatures mystérieuses. Du célèbre monstre du <strong>Loch Ness</strong> aux légendes contemporaines, ces mythes fascinent les populations depuis la nuit des temps.
+        </p>
+<p data-i18n="k107">
+          Aujourd'hui, les canaux numériques rendent leur diffusion instantanée et mondiale. On assiste même à la naissance de nouveaux mythes collectifs, à travers les <em>copypastas</em> ou des histoires virales qui se transforment et s'auto-entretiennent en ligne désormais accélérées par les outils d'intelligence artificielle générative.
+        </p>
+<div class="cta-banner">
+<div>
+<span class="badge badge-red" data-i18n="k98">MISE EN PERSPECTIVE</span>
+<h3 data-i18n="k108">Les mythes ont leurs mécanismes</h3>
+<p data-i18n="k109">Kuchisake-onna, Serbian Dancing Lady, Jaime Maussan : cinq mécanismes communs expliquent comment l'inconnu devient un récit collectif.</p>
+</div>
+<a class="btn btn-primary" data-i18n="k110" href="mythes.html">Lire la fabrique des mythes →</a>
+</div>
+<div class="cta-banner">
+<div>
+<span class="badge badge-cyan" data-i18n="k111">MÉTHODOLOGIE &amp; OSINT</span>
+<h3 data-i18n="k112">Comment avons-nous mené cette enquête ?</h3>
+<p data-i18n="k113">Découvrez notre organisation en deux équipes, les outils OSINT utilisés (opérateurs booléens, WHOIS, Epieos) et les coulisses de la création du site.</p>
+</div>
+<a class="btn btn-primary" data-i18n="k114" href="coulisses.html">Explorer les coulisses →</a>
+</div>
+</section>
+</main>
+</div>
+<div aria-hidden="true" aria-label="Aperçu agrandi de l'image" aria-modal="true" class="lightbox" data-i18n-attr="aria-label:a139" id="lightbox" role="dialog">
+<button aria-label="Fermer l'aperçu" class="lightbox-close" data-i18n-attr="aria-label:a140" id="lightboxClose">×</button>
+<div class="lightbox-content">
+<img alt="" id="lightboxImg" src=""/>
+<p id="lightboxCaption"></p>
+</div>
+</div>
+<footer class="site-footer">
+<div class="container footer-inner">
+<p data-i18n="k115"><strong>DOSSIER #67</strong> — Enquête sur le phénomène du ptérodactyle de Ciudad Juárez.</p>
+<a data-i18n="k116" href="coulisses.html">Accéder aux coulisses de l'enquête →</a>
+</div>
+</footer>
+<script src="i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

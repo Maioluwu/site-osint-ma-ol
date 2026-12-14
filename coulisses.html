@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Les Coulisses de l'enquête — Dossier Ptérodactyle</title>
+<meta content="Méthodologie, organisation en deux équipes et outils OSINT utilisés pour élucider le phénomène viral des ptérodactyles au Mexique." name="description"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Space+Grotesk:wght@600;700&amp;display=swap" rel="stylesheet"/>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')==='light'?'light':'dark'}catch(e){document.documentElement.dataset.theme='dark'}</script>
+<link href="style.css" rel="stylesheet"/>
+</head>
+<body data-page="coulisses">
+<div aria-hidden="true" class="progress-bar" id="progressBar"></div>
+<header class="site-header">
+<div class="container header-inner">
+<a class="brand" href="index.html">
+<span aria-hidden="true" class="brand-dot"></span>
+<span data-i18n="k3">DOSSIER <strong>#2026-CJZ</strong></span>
+</a>
+<button aria-controls="mainNav" aria-expanded="false" aria-label="Ouvrir le menu" class="nav-toggle" data-i18n-attr="aria-label:a117" id="navToggle">
+<span></span><span></span><span></span>
+</button>
+<nav aria-label="Navigation principale" class="main-nav" data-i18n-attr="aria-label:a118" id="mainNav">
+<a class="nav-link" data-i18n="k4" href="index.html">L'Enquête</a>
+<a class="nav-link active" data-i18n="k5" href="coulisses.html">Les Coulisses</a>
+<a class="nav-link" data-i18n="k6" href="mythes.html">La Fabrique des mythes</a>
+</nav>
+<div class="header-tools">
+<div aria-label="Langue" class="lang-switch" data-i18n-attr="aria-label:ui.lang" role="group">
+<button aria-pressed="true" class="lang-btn" data-lang="fr" type="button">FR</button>
+<button aria-pressed="false" class="lang-btn" data-lang="en" type="button">EN</button>
+</div>
+<button aria-label="Passer au thème clair" class="theme-toggle" id="themeToggle" type="button">
+<svg aria-hidden="true" class="icon-sun" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-width="2" viewbox="0 0 24 24" width="18"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+<svg aria-hidden="true" class="icon-moon" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>
+</button>
+</div>
+</div>
+</header>
+<main class="container coulisses-main">
+<section class="coulisses-hero reveal">
+<div class="eyebrow">
+<span class="badge badge-cyan" data-i18n="k141">CARNET DE BORD OSINT</span>
+<span class="mono-meta" data-i18n="k142">MÉTHODOLOGIE &amp; COULISSES</span>
+</div>
+<h1 data-i18n="k143">Dans les coulisses de l'enquête</h1>
+<p class="lead" data-i18n="k144">
+        Tout est parti d'une simple vidéo de caméra de surveillance longue de seulement <strong>1,5 seconde</strong>. Notre objectif : décrypter le phénomène des « ptérodactyles au-dessus de Mexico », devenu une avalanche de compilations sur TikTok et Instagram.
+      </p>
+</section>
+<section class="coulisses-section reveal">
+<div class="chapter-meta">
+<span class="chapter-num" data-i18n="k145">ÉTAPE 01</span>
+<span class="mono-meta" data-i18n="k146">RÉPARTITION DES TÂCHES</span>
+</div>
+<h2 data-i18n="k147">Une investigation menée en deux équipes</h2>
+<p data-i18n="k148">
+        Pour couvrir à la fois l'ampleur virale et la vérification technique des images, nous avons réparti nos recherches entre deux pôles complémentaires :
+      </p>
+<div class="teams-grid">
+<article class="team-card">
+<span class="badge badge-cyan" data-i18n="k149">ÉQUIPE 01</span>
+<h3 data-i18n="k150">Veille &amp; Analyse virale</h3>
+<p data-i18n="k151">
+            Chargée de visionner un grand volume de contenus liés au phénomène des ptérodactyles afin de comprendre leur origine apparente, ce qu'ils mettent en scène, la manière dont ils sont montés et les réactions des internautes.
+          </p>
+</article>
+<article class="team-card">
+<span class="badge badge-red" data-i18n="k152">ÉQUIPE 02</span>
+<h3 data-i18n="k153">Traque de la source &amp; Fact-checking</h3>
+<p data-i18n="k154">
+            Chargée de remonter jusqu'à la vidéo originale, d'analyser minutieusement les séquences et photographies disponibles, et de rassembler les preuves démontrant qu'il ne s'agit pas de véritables dinosaures.
+          </p>
+</article>
+</div>
+</section>
+<section class="coulisses-section reveal">
+<div class="chapter-meta">
+<span class="chapter-num" data-i18n="k155">ÉTAPE 02</span>
+<span class="mono-meta" data-i18n="k156">BOÎTE À OUTILS OSINT</span>
+</div>
+<h2 data-i18n="k157">Pistes explorées, outils utilisés et limites rencontrées</h2>
+<p data-i18n="k158">
+        La multitude de vidéos circulant en ligne a rendu les recherches complexes. Cliquez sur chaque volet ci-dessous pour détailler notre démarche pas à pas :
+      </p>
+<div class="accordion-list">
+<div class="accordion-item is-open">
+<button aria-expanded="true" class="accordion-trigger">
+<span data-i18n="k159"><strong>01.</strong> Mots-clés, opérateurs booléens &amp; recoupement de sources</span>
+<span aria-hidden="true" class="accordion-icon">−</span>
+</button>
+<div class="accordion-panel">
+<p data-i18n="k160">
+              La vidéo originale a été retrouvée en comparant méthodiquement les dates de publication des différentes séquences à l'aide de mots-clés ciblés et d'<strong>opérateurs booléens</strong>, tout en croisant plusieurs articles en ligne. Une fois ce clip source identifié, nous avons répertorié plusieurs mèmes dérivés afin de retracer la mécanique virale du phénomène.
+            </p>
+</div>
+</div>
+<div class="accordion-item">
+<button aria-expanded="false" class="accordion-trigger">
+<span data-i18n="k161"><strong>02.</strong> Enquête sur Maussan Televisión &amp; outil WHOIS</span>
+<span aria-hidden="true" class="accordion-icon">+</span>
+</button>
+<div class="accordion-panel">
+<p data-i18n="k162">
+              Nos recherches nous ont conduits vers <em>Maussan Televisión</em>, dont nous avons inspecté le site officiel et les différents réseaux sociaux. L'interrogation via l'outil <strong>WHOIS</strong> a livré peu d'informations techniques, mais nous a permis de vérifier que le site avait été créé en <strong>2024</strong>.
+            </p>
+</div>
+</div>
+<div class="accordion-item">
+<button aria-expanded="false" class="accordion-trigger">
+<span data-i18n="k163"><strong>03.</strong> Limites rencontrées : le cas d'Epieos</span>
+<span aria-hidden="true" class="accordion-icon">+</span>
+</button>
+<div class="accordion-panel">
+<p data-i18n="k164">
+              Certains outils OSINT complémentaires comme <strong>Epieos</strong> n'ont pas pu être exploités faute d'informations publiques exploitables (adresses e-mail ou identifiants associés disponibles).
+            </p>
+</div>
+</div>
+<div class="accordion-item">
+<button aria-expanded="false" class="accordion-trigger">
+<span data-i18n="k165"><strong>04.</strong> Analyse des réseaux sociaux &amp; paradoxe de notoriété</span>
+<span aria-hidden="true" class="accordion-icon">+</span>
+</button>
+<div class="accordion-panel">
+<p data-i18n="k166">
+              L'observation des comptes sociaux et des commentaires publics a révélé un constat frappant : Jaime Maussan semble rester une figure assez respectée dans son pays d'origine, le Mexique, alors même que la quasi-totalité de ses « découvertes » sont fausses ou fabriquées de toutes pièces par lui-même et son équipe.
+            </p>
+</div>
+</div>
+</div>
+</section>
+<section class="coulisses-section reveal">
+<div class="chapter-meta">
+<span class="chapter-num" data-i18n="k167">ÉTAPE 03</span>
+<span class="mono-meta" data-i18n="k168">CLÔTURE DU DOSSIER</span>
+</div>
+<h2 data-i18n="k169">Conclusion et fabrication du site</h2>
+<div class="conclusion-grid">
+<div class="conclusion-card">
+<span class="badge badge-cyan" data-i18n="k170">HYPOTHÈSE RETENUE</span>
+<h3 data-i18n="k171">Mystère élucidé</h3>
+<p data-i18n="k172">
+            En suivant notre fil conducteur, l'hypothèse la plus solide est qu'une caméra de surveillance a véritablement filmé un <strong>grand oiseau</strong>, ensuite déformé par un outil d'amélioration IA et amplifié par l'écosystème de Jaime Maussan puis par les internautes. Arrivés à ce constat documenté, nous avons considéré l'enquête comme conclue.
+          </p>
+</div>
+<div class="conclusion-card">
+<span class="badge badge-cyan" data-i18n="k173">TRANSPARENCE TECHNIQUE</span>
+<h3 data-i18n="k174">Conception du web-documentaire</h3>
+<p data-i18n="k175">
+            Pour présenter nos résultats de façon claire et interactive, nous avons conçu ce site en HTML, CSS et JavaScript en combinant du <strong>code écrit à la main</strong> et de la <strong>programmation assistée par Claude</strong>.
+          </p>
+</div>
+</div>
+<div class="back-cta">
+<a class="btn btn-primary" data-i18n="k176" href="index.html">← Retourner lire l'enquête complète</a>
+</div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer-inner">
+<p data-i18n="k177"><strong>DOSSIER #2026-CJZ</strong> — Page Coulisses &amp; Méthodologie OSINT.</p>
+<a data-i18n="k178" href="index.html">← Retour à l'enquête</a>
+</div>
+</footer>
+<script src="i18n.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
